@@ -1,0 +1,250 @@
+{
+  "source": "Офіційна редакція ПДР України (МВС · pdr.infotech.gov.ua)",
+  "sections": [
+    {
+      "number": 1,
+      "code": "Розділ 1",
+      "title": "Загальні положення",
+      "clausesCount": 10,
+      "file": "data/pdr/sec-01.json"
+    },
+    {
+      "number": 2,
+      "code": "Розділ 2",
+      "title": "Обов'язки і права водіїв механічних транспортних засобів",
+      "clausesCount": 18,
+      "file": "data/pdr/sec-02.json"
+    },
+    {
+      "number": 3,
+      "code": "Розділ 3",
+      "title": "Рух транспортних засобів із спеціальними сигналами",
+      "clausesCount": 6,
+      "file": "data/pdr/sec-03.json"
+    },
+    {
+      "number": 4,
+      "code": "Розділ 4",
+      "title": "Обов'язки і права пішоходів",
+      "clausesCount": 21,
+      "file": "data/pdr/sec-04.json"
+    },
+    {
+      "number": 5,
+      "code": "Розділ 5",
+      "title": "Обов'язки і права пасажирів",
+      "clausesCount": 5,
+      "file": "data/pdr/sec-05.json"
+    },
+    {
+      "number": 6,
+      "code": "Розділ 6",
+      "title": "Вимоги до велосипедистів",
+      "clausesCount": 7,
+      "file": "data/pdr/sec-06.json"
+    },
+    {
+      "number": 7,
+      "code": "Розділ 7",
+      "title": "Вимоги до осіб, які керують гужовим транспортом, і погоничам тварин",
+      "clausesCount": 8,
+      "file": "data/pdr/sec-07.json"
+    },
+    {
+      "number": 8,
+      "code": "Розділ 8",
+      "title": "Регулювання дорожнього руху",
+      "clausesCount": 23,
+      "file": "data/pdr/sec-08.json"
+    },
+    {
+      "number": 9,
+      "code": "Розділ 9",
+      "title": "Попереджувальні сигнали",
+      "clausesCount": 12,
+      "file": "data/pdr/sec-09.json"
+    },
+    {
+      "number": 10,
+      "code": "Розділ 10",
+      "title": "Початок руху та зміна його напрямку",
+      "clausesCount": 11,
+      "file": "data/pdr/sec-10.json"
+    },
+    {
+      "number": 11,
+      "code": "Розділ 11",
+      "title": "Розташування транспортних засобів на дорозі",
+      "clausesCount": 14,
+      "file": "data/pdr/sec-11.json"
+    },
+    {
+      "number": 12,
+      "code": "Розділ 12",
+      "title": "Швидкість руху",
+      "clausesCount": 12,
+      "file": "data/pdr/sec-12.json"
+    },
+    {
+      "number": 13,
+      "code": "Розділ 13",
+      "title": "Дистанція, інтервал, зустрічний роз'їзд",
+      "clausesCount": 4,
+      "file": "data/pdr/sec-13.json"
+    },
+    {
+      "number": 14,
+      "code": "Розділ 14",
+      "title": "Обгін",
+      "clausesCount": 6,
+      "file": "data/pdr/sec-14.json"
+    },
+    {
+      "number": 15,
+      "code": "Розділ 15",
+      "title": "Зупинка і стоянка",
+      "clausesCount": 15,
+      "file": "data/pdr/sec-15.json"
+    },
+    {
+      "number": 16,
+      "code": "Розділ 16",
+      "title": "Проїзд перехресть",
+      "clausesCount": 15,
+      "file": "data/pdr/sec-16.json"
+    },
+    {
+      "number": 17,
+      "code": "Розділ 17",
+      "title": "Переваги маршрутних транспортних засобів",
+      "clausesCount": 5,
+      "file": "data/pdr/sec-17.json"
+    },
+    {
+      "number": 18,
+      "code": "Розділ 18",
+      "title": "Проїзд пішохідних переходів і зупинок транспортних засобів",
+      "clausesCount": 9,
+      "file": "data/pdr/sec-18.json"
+    },
+    {
+      "number": 19,
+      "code": "Розділ 19",
+      "title": "Користування зовнішніми світловими приладами",
+      "clausesCount": 9,
+      "file": "data/pdr/sec-19.json"
+    },
+    {
+      "number": 20,
+      "code": "Розділ 20",
+      "title": "Рух через залізничні переїзди",
+      "clausesCount": 10,
+      "file": "data/pdr/sec-20.json"
+    },
+    {
+      "number": 21,
+      "code": "Розділ 21",
+      "title": "Перевезення пасажирів",
+      "clausesCount": 16,
+      "file": "data/pdr/sec-21.json"
+    },
+    {
+      "number": 22,
+      "code": "Розділ 22",
+      "title": "Перевезення вантажу",
+      "clausesCount": 7,
+      "file": "data/pdr/sec-22.json"
+    },
+    {
+      "number": 23,
+      "code": "Розділ 23",
+      "title": "Буксирування і експлуатація транспортних складів",
+      "clausesCount": 11,
+      "file": "data/pdr/sec-23.json"
+    },
+    {
+      "number": 24,
+      "code": "Розділ 24",
+      "title": "Навчальна їзда",
+      "clausesCount": 9,
+      "file": "data/pdr/sec-24.json"
+    },
+    {
+      "number": 25,
+      "code": "Розділ 25",
+      "title": "Рух транспортних засобів у колонах",
+      "clausesCount": 6,
+      "file": "data/pdr/sec-25.json"
+    },
+    {
+      "number": 26,
+      "code": "Розділ 26",
+      "title": "Рух у житловій та пішохідній зоні",
+      "clausesCount": 4,
+      "file": "data/pdr/sec-26.json"
+    },
+    {
+      "number": 27,
+      "code": "Розділ 27",
+      "title": "Рух по автомагістралях і дорогах для автомобілів",
+      "clausesCount": 5,
+      "file": "data/pdr/sec-27.json"
+    },
+    {
+      "number": 28,
+      "code": "Розділ 28",
+      "title": "Рух по гірських дорогах і на крутих спусках",
+      "clausesCount": 3,
+      "file": "data/pdr/sec-28.json"
+    },
+    {
+      "number": 29,
+      "code": "Розділ 29",
+      "title": "Міжнародний рух",
+      "clausesCount": 2,
+      "file": "data/pdr/sec-29.json"
+    },
+    {
+      "number": 30,
+      "code": "Розділ 30",
+      "title": "Номерні, розпізнавальні знаки, написи і позначення",
+      "clausesCount": 7,
+      "file": "data/pdr/sec-30.json"
+    },
+    {
+      "number": 31,
+      "code": "Розділ 31",
+      "title": "Технічний стан транспортних засобів та їх обладнання",
+      "clausesCount": 14,
+      "file": "data/pdr/sec-31.json"
+    },
+    {
+      "number": 32,
+      "code": "Розділ 32",
+      "title": "Окремі питання дорожнього руху, що вимагають узгодження",
+      "clausesCount": 3,
+      "file": "data/pdr/sec-32.json"
+    },
+    {
+      "number": 33,
+      "code": "Розділ 33",
+      "title": "Дорожні знаки",
+      "clausesCount": 7,
+      "file": "data/pdr/sec-33.json"
+    },
+    {
+      "number": 34,
+      "code": "Розділ 34",
+      "title": "Дорожня розмітка",
+      "clausesCount": 2,
+      "file": "data/pdr/sec-34.json"
+    },
+    {
+      "number": 35,
+      "code": "Розділ 35",
+      "title": "Медицина",
+      "clausesCount": 31,
+      "file": "data/pdr/sec-35.json"
+    }
+  ]
+}
