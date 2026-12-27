@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Знак 2.1 Дати дорогу">
+  <!-- Outer white border with subtle stroke for light/dark themes -->
+  <path d="M12 20 Q8 13 16 13 L104 13 Q112 13 108 20 L64 103 Q60 110 56 103 Z" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <!-- Red inverted triangle -->
+  <path d="M15 21 Q12 16 18 16 L102 16 Q108 16 105 21 L63 100 Q60 105 57 100 Z" fill="#DC2626"/>
+  <!-- Inner white triangle -->
+  <polygon points="31,29 89,29 60,84" fill="#FFFFFF"/>
+</svg>

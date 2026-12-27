@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 240" role="img" aria-label="Умови оформлення ДТП за Європротоколом">
+  <rect width="600" height="240" rx="14" fill="#F1F5F9"/>
+  <rect x="18" y="18" width="564" height="204" rx="12" fill="#FFFFFF" stroke="#2563EB" stroke-width="2.5"/>
+  <rect x="18" y="18" width="564" height="42" rx="10" fill="#DBEAFE"/>
+  <text x="300" y="45" text-anchor="middle" fill="#1E3A8A" font-family="system-ui, Arial, sans-serif" font-weight="800" font-size="16">Європротокол без поліції — обов'язкові всі умови (ПДР 2.11)</text>
+
+  <g font-family="system-ui, Arial, sans-serif" font-weight="700" font-size="14" fill="#0F172A">
+    <!-- Left column -->
+    <circle cx="52" cy="92" r="13" fill="#16A34A"/>
+    <text x="52" y="97" text-anchor="middle" fill="#FFFFFF" font-size="13">1</text>
+    <text x="76" y="97">Контактне зіткнення рівно 2 ТЗ</text>
+
+    <circle cx="52" cy="136" r="13" fill="#16A34A"/>
+    <text x="52" y="141" text-anchor="middle" fill="#FFFFFF" font-size="13">2</text>
+    <text x="76" y="141">В обох є чинні поліси ОСЦПВ</text>
+
+    <circle cx="52" cy="180" r="13" fill="#16A34A"/>
+    <text x="52" y="185" text-anchor="middle" fill="#FFFFFF" font-size="13">3</text>
+    <text x="76" y="185">Пошкоджено лише самі ТЗ</text>
+
+    <!-- Right column -->
+    <circle cx="326" cy="92" r="13" fill="#16A34A"/>
+    <text x="326" y="97" text-anchor="middle" fill="#FFFFFF" font-size="13">4</text>
+    <text x="350" y="97">Немає шкоди життю і здоров'ю</text>
+
+    <circle cx="326" cy="136" r="13" fill="#16A34A"/>
+    <text x="326" y="141" text-anchor="middle" fill="#FFFFFF" font-size="13">5</text>
+    <text x="350" y="141">Немає ознак сп'яніння / ліків</text>
+
+    <circle cx="326" cy="180" r="13" fill="#16A34A"/>
+    <text x="326" y="185" text-anchor="middle" fill="#FFFFFF" font-size="13">6</text>
+    <text x="350" y="185">Згода обох щодо обставин ДТП</text>
+  </g>
+</svg>

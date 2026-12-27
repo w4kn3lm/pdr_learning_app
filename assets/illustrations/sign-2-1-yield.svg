@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 250" role="img" aria-label="Дія знака 2.1 Дати дорогу">
+  <rect width="600" height="250" rx="14" fill="#E2E8F0"/>
+  <!-- Vertical secondary road -->
+  <rect x="240" y="0" width="120" height="250" fill="#475569"/>
+  <line x1="300" y1="0" x2="300" y2="250" stroke="#FFFFFF" stroke-width="2.5" stroke-dasharray="12 10"/>
+  <!-- Horizontal main road -->
+  <rect x="0" y="68" width="600" height="106" fill="#475569"/>
+  <line x1="0" y1="121" x2="600" y2="121" stroke="#FFFFFF" stroke-width="3" stroke-dasharray="16 12"/>
+  <!-- Intersection box clean -->
+  <rect x="240" y="68" width="120" height="106" fill="#475569"/>
+  <!-- Yield dashed line 1.13 -->
+  <line x1="300" y1="176" x2="358" y2="176" stroke="#FFFFFF" stroke-width="5" stroke-dasharray="7 5"/>
+
+  <!-- Main road car (amber, priority #1) -->
+  <g transform="translate(115, 130)">
+    <rect width="92" height="36" rx="8" fill="#F59E0B" stroke="#92400E" stroke-width="2"/>
+    <rect x="52" y="5" width="20" height="26" rx="4" fill="#FEF3C7"/>
+  </g>
+  <line x1="212" y1="148" x2="290" y2="148" stroke="#FACC15" stroke-width="4.5"/>
+  <polygon points="294,148 280,139 280,157" fill="#FACC15"/>
+  <circle cx="160" cy="112" r="14" fill="#16A34A"/>
+  <text x="160" y="117" text-anchor="middle" fill="#FFFFFF" font-family="system-ui, Arial, sans-serif" font-weight="800" font-size="14">1</text>
+
+  <!-- Your car (blue, yields #2) -->
+  <g transform="translate(312, 186)">
+    <rect width="36" height="54" rx="8" fill="#2563EB" stroke="#1E3A8A" stroke-width="2"/>
+    <rect x="5" y="10" width="26" height="16" rx="4" fill="#93C5FD"/>
+  </g>
+  <circle cx="386" cy="212" r="14" fill="#DC2626"/>
+  <text x="386" y="217" text-anchor="middle" fill="#FFFFFF" font-family="system-ui, Arial, sans-serif" font-weight="800" font-size="14">2</text>
+
+  <!-- Sign 2.1 -->
+  <g transform="translate(368, 132) scale(0.42)">
+    <path d="M12 20 Q8 13 16 13 L104 13 Q112 13 108 20 L64 103 Q60 110 56 103 Z" fill="#FFFFFF" stroke="#0F172A" stroke-width="2"/>
+    <path d="M15 21 Q12 16 18 16 L102 16 Q108 16 105 21 L63 100 Q60 105 57 100 Z" fill="#DC2626"/>
+    <polygon points="31,29 89,29 60,84" fill="#FFFFFF"/>
+  </g>
+
+  <rect x="18" y="14" width="276" height="36" rx="8" fill="#FFFFFF" stroke="#DC2626" stroke-width="2"/>
+  <text x="156" y="37" text-anchor="middle" fill="#991B1B" font-family="system-ui, Arial, sans-serif" font-weight="800" font-size="13.5">Знак 2.1: дати дорогу ТЗ на головній</text>
+  <rect x="424" y="182" width="160" height="52" rx="8" fill="#FFFFFF" stroke="#64748B" stroke-width="1.5"/>
+  <text x="504" y="204" text-anchor="middle" fill="#0F172A" font-family="system-ui, Arial, sans-serif" font-weight="700" font-size="12">Повна зупинка не</text>
+  <text x="504" y="222" text-anchor="middle" fill="#0F172A" font-family="system-ui, Arial, sans-serif" font-weight="700" font-size="12">обов'язкова, якщо вільно</text>
+</svg>

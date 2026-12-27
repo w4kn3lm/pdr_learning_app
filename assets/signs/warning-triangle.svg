@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 110" width="120" height="110" role="img" aria-label="Знак аварійної зупинки">
+  <!-- Outer red reflective frame -->
+  <path d="M60 8 L112 98 Q114 102 109 102 L11 102 Q6 102 8 98 Z"
+        fill="#DC2626" stroke="#991B1B" stroke-width="2" stroke-linejoin="round"/>
+  <!-- Inner bright orange-red reflective strip -->
+  <path d="M60 22 L100 92 L20 92 Z"
+        fill="none" stroke="#FB923C" stroke-width="4" stroke-linejoin="round"/>
+  <!-- Hollow center triangle -->
+  <path d="M60 32 L90 84 L30 84 Z"
+        fill="#FFFFFF" stroke="#B91C1C" stroke-width="1.5" stroke-linejoin="round"/>
+  <!-- Support stand hint -->
+  <rect x="26" y="102" width="14" height="4" rx="1.5" fill="#475569"/>
+  <rect x="80" y="102" width="14" height="4" rx="1.5" fill="#475569"/>
+</svg>

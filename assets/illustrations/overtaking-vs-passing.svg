@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 250" role="img" aria-label="Порівняння обгону та випередження">
+  <rect width="600" height="250" rx="14" fill="#F1F5F9"/>
+
+  <!-- Left panel: Обгін -->
+  <rect x="14" y="14" width="278" height="222" rx="12" fill="#FFFFFF" stroke="#DC2626" stroke-width="2.5"/>
+  <rect x="14" y="14" width="278" height="36" rx="10" fill="#FEE2E2"/>
+  <text x="153" y="38" text-anchor="middle" fill="#991B1B" font-family="system-ui, Arial, sans-serif" font-weight="800" font-size="15">ОБГІН (виїзд на зустрічну)</text>
+  <!-- Road -->
+  <rect x="30" y="66" width="246" height="106" rx="6" fill="#475569"/>
+  <line x1="30" y1="119" x2="276" y2="119" stroke="#FFFFFF" stroke-width="2.5" stroke-dasharray="12 10"/>
+  <!-- Slow car -->
+  <rect x="128" y="130" width="60" height="28" rx="6" fill="#F59E0B"/>
+  <!-- Overtaking car path -->
+  <path d="M58 144 C76 144, 88 92, 118 92 H198 C222 92, 232 144, 250 144" fill="none" stroke="#38BDF8" stroke-width="4" stroke-dasharray="7 5"/>
+  <polygon points="256,144 244,136 244,152" fill="#38BDF8"/>
+  <rect x="40" y="130" width="42" height="28" rx="6" fill="#2563EB"/>
+  <text x="153" y="84" text-anchor="middle" fill="#FECACA" font-family="system-ui, Arial, sans-serif" font-weight="700" font-size="11.5">← смуга зустрічного руху</text>
+  <text x="153" y="198" text-anchor="middle" fill="#0F172A" font-family="system-ui, Arial, sans-serif" font-weight="700" font-size="12.5">Обов'язково пов'язане з виїздом</text>
+  <text x="153" y="216" text-anchor="middle" fill="#991B1B" font-family="system-ui, Arial, sans-serif" font-weight="800" font-size="12.5">на смугу зустрічного руху</text>
+
+  <!-- Right panel: Випередження -->
+  <rect x="308" y="14" width="278" height="222" rx="12" fill="#FFFFFF" stroke="#16A34A" stroke-width="2.5"/>
+  <rect x="308" y="14" width="278" height="36" rx="10" fill="#DCFCE7"/>
+  <text x="447" y="38" text-anchor="middle" fill="#166534" font-family="system-ui, Arial, sans-serif" font-weight="800" font-size="15">ВИПЕРЕДЖЕННЯ (попутна)</text>
+  <!-- Road -->
+  <rect x="324" y="66" width="246" height="106" rx="6" fill="#475569"/>
+  <line x1="324" y1="119" x2="570" y2="119" stroke="#FFFFFF" stroke-width="2.5" stroke-dasharray="12 10"/>
+  <!-- Slow car -->
+  <rect x="422" y="130" width="60" height="28" rx="6" fill="#F59E0B"/>
+  <!-- Passing car in same-direction left lane -->
+  <rect x="348" y="79" width="44" height="28" rx="6" fill="#16A34A"/>
+  <line x1="398" y1="93" x2="538" y2="93" stroke="#4ADE80" stroke-width="4"/>
+  <polygon points="544,93 532,85 532,101" fill="#4ADE80"/>
+  <text x="470" y="112" text-anchor="middle" fill="#BBF7D0" font-family="system-ui, Arial, sans-serif" font-weight="700" font-size="11">попутна смуга →</text>
+  <text x="447" y="198" text-anchor="middle" fill="#0F172A" font-family="system-ui, Arial, sans-serif" font-weight="700" font-size="12.5">Рух зі швидкістю більшою, ніж</text>
+  <text x="447" y="216" text-anchor="middle" fill="#166534" font-family="system-ui, Arial, sans-serif" font-weight="800" font-size="12.5">у попутного ТЗ (без зустрічної)</text>
+</svg>

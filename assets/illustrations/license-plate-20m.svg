@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 220" role="img" aria-label="Читабельність номерного знака з відстані 20 м">
+  <rect width="600" height="220" rx="14" fill="#F1F5F9"/>
+  <!-- Road base -->
+  <rect x="20" y="146" width="560" height="34" rx="4" fill="#475569"/>
+  <!-- Car rear/side view -->
+  <g transform="translate(46, 76)">
+    <rect x="0" y="26" width="124" height="52" rx="10" fill="#2563EB" stroke="#1E3A8A" stroke-width="2"/>
+    <path d="M18 28 L34 6 H96 L112 28 Z" fill="#1D4ED8"/>
+    <rect x="30" y="12" width="66" height="15" rx="3" fill="#BAE6FD"/>
+    <!-- Taillights -->
+    <rect x="4" y="34" width="16" height="12" rx="3" fill="#EF4444"/>
+    <rect x="104" y="34" width="16" height="12" rx="3" fill="#EF4444"/>
+    <!-- License plate -->
+    <rect x="38" y="48" width="48" height="16" rx="2" fill="#FFFFFF" stroke="#0F172A" stroke-width="1.5"/>
+    <rect x="38" y="48" width="8" height="16" fill="#1D4ED8"/>
+    <text x="66" y="60" text-anchor="middle" fill="#0F172A" font-family="monospace" font-weight="800" font-size="9">AA 2026</text>
+    <!-- Wheels -->
+    <circle cx="22" cy="78" r="10" fill="#0F172A"/>
+    <circle cx="102" cy="78" r="10" fill="#0F172A"/>
+  </g>
+
+  <!-- Observer eye icon at right -->
+  <g transform="translate(494, 88)">
+    <path d="M0 24 Q28 -6 56 24 Q28 54 0 24 Z" fill="#FFFFFF" stroke="#0F172A" stroke-width="3"/>
+    <circle cx="28" cy="24" r="10" fill="#16A34A"/>
+    <circle cx="28" cy="24" r="4.5" fill="#0F172A"/>
+  </g>
+
+  <!-- Vision cone / 20 m arrow -->
+  <line x1="178" y1="112" x2="486" y2="112" stroke="#16A34A" stroke-width="3.5" stroke-dasharray="10 6"/>
+  <polygon points="178,112 192,104 192,120" fill="#16A34A"/>
+  <polygon points="486,112 472,104 472,120" fill="#16A34A"/>
+  <rect x="258" y="84" width="148" height="36" rx="18" fill="#16A34A"/>
+  <text x="332" y="108" text-anchor="middle" fill="#FFFFFF" font-family="system-ui, Arial, sans-serif" font-weight="800" font-size="16">відстань 20 м</text>
+
+  <text x="300" y="38" text-anchor="middle" fill="#0F172A" font-family="system-ui, Arial, sans-serif" font-weight="800" font-size="16">Символи номерного знака мають чітко визначатися</text>
+  <text x="300" y="202" text-anchor="middle" fill="#475569" font-family="system-ui, Arial, sans-serif" font-weight="700" font-size="13">ПДР 2.9 в: не закритий, не забруднений, не перевернутий, освітлений у темну пору доби</text>
+</svg>

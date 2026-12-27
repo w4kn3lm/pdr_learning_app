@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Знак 5.1 Автомагістраль">
+  <rect x="16" y="8" width="88" height="104" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <rect x="20" y="12" width="80" height="96" rx="7" fill="#15803D"/>
+  <!-- Two perspective carriageways -->
+  <polygon points="34,98 48,26 55,26 49,98" fill="#FFFFFF"/>
+  <polygon points="86,98 72,26 65,26 71,98" fill="#FFFFFF"/>
+  <!-- Overpass bridge -->
+  <rect x="26" y="47" width="68" height="10" rx="2" fill="#FFFFFF" stroke="#15803D" stroke-width="2.5"/>
+</svg>

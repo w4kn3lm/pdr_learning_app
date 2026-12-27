@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Знак 2.2 Проїзд без зупинки заборонено">
+  <!-- Octagon outer -->
+  <polygon points="38,8 82,8 112,38 112,82 82,112 38,112 8,82 8,38" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <!-- Red octagon -->
+  <polygon points="40,12 80,12 108,40 108,80 80,108 40,108 12,80 12,40" fill="#DC2626"/>
+  <!-- Inner white ring -->
+  <polygon points="41.5,16 78.5,16 104,41.5 104,78.5 78.5,104 41.5,104 16,78.5 16,41.5" fill="none" stroke="#FFFFFF" stroke-width="2.5"/>
+  <text x="60" y="70" text-anchor="middle" fill="#FFFFFF" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-weight="800" font-size="29" letter-spacing="1">STOP</text>
+</svg>

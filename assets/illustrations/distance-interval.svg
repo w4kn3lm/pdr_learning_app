@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 250" role="img" aria-label="Безпечна дистанція та безпечний інтервал">
+  <rect width="600" height="250" rx="14" fill="#F1F5F9"/>
+  <!-- Road -->
+  <rect x="20" y="34" width="560" height="176" rx="8" fill="#475569"/>
+  <!-- Solid edge lines -->
+  <line x1="20" y1="42" x2="580" y2="42" stroke="#FFFFFF" stroke-width="3"/>
+  <line x1="20" y1="202" x2="580" y2="202" stroke="#FFFFFF" stroke-width="3"/>
+  <!-- Dashed center line -->
+  <line x1="20" y1="122" x2="580" y2="122" stroke="#FFFFFF" stroke-width="3" stroke-dasharray="18 14"/>
+
+  <!-- Car 1 (blue, back bottom lane) -->
+  <g transform="translate(80, 140)">
+    <rect width="110" height="46" rx="11" fill="#2563EB" stroke="#1E3A8A" stroke-width="2"/>
+    <rect x="64" y="6" width="24" height="34" rx="5" fill="#93C5FD"/>
+    <rect x="18" y="8" width="16" height="30" rx="4" fill="#93C5FD"/>
+  </g>
+  <!-- Car 2 (amber, front bottom lane) -->
+  <g transform="translate(365, 140)">
+    <rect width="110" height="46" rx="11" fill="#F59E0B" stroke="#92400E" stroke-width="2"/>
+    <rect x="64" y="6" width="24" height="34" rx="5" fill="#FEF3C7"/>
+    <rect x="18" y="8" width="16" height="30" rx="4" fill="#FEF3C7"/>
+  </g>
+  <!-- Car 3 (green, top lane beside Car 2) -->
+  <g transform="translate(365, 58)">
+    <rect width="110" height="46" rx="11" fill="#16A34A" stroke="#14532D" stroke-width="2"/>
+    <rect x="64" y="6" width="24" height="34" rx="5" fill="#BBF7D0"/>
+    <rect x="18" y="8" width="16" height="30" rx="4" fill="#BBF7D0"/>
+  </g>
+
+  <!-- Safe Distance arrow (between Car 1 and Car 2) -->
+  <g>
+    <line x1="196" y1="163" x2="358" y2="163" stroke="#FACC15" stroke-width="4"/>
+    <polygon points="196,163 209,155 209,171" fill="#FACC15"/>
+    <polygon points="358,163 345,155 345,171" fill="#FACC15"/>
+    <rect x="208" y="130" width="138" height="24" rx="6" fill="#0F172A" opacity="0.86"/>
+    <text x="277" y="147" text-anchor="middle" fill="#FACC15" font-family="system-ui, Arial, sans-serif" font-weight="800" font-size="13">ДИСТАНЦІЯ</text>
+  </g>
+
+  <!-- Safe Interval arrow (between Car 2 and Car 3) -->
+  <g>
+    <line x1="510" y1="106" x2="510" y2="138" stroke="#38BDF8" stroke-width="4"/>
+    <polygon points="510,104 503,115 517,115" fill="#38BDF8"/>
+    <polygon points="510,140 503,129 517,129" fill="#38BDF8"/>
+    <line x1="477" y1="104" x2="520" y2="104" stroke="#38BDF8" stroke-width="1.5" stroke-dasharray="3 3"/>
+    <line x1="477" y1="140" x2="520" y2="140" stroke="#38BDF8" stroke-width="1.5" stroke-dasharray="3 3"/>
+    <rect x="492" y="68" width="84" height="24" rx="6" fill="#0F172A" opacity="0.86"/>
+    <text x="534" y="85" text-anchor="middle" fill="#38BDF8" font-family="system-ui, Arial, sans-serif" font-weight="800" font-size="12">ІНТЕРВАЛ</text>
+  </g>
+
+  <!-- Footer legend -->
+  <text x="300" y="234" text-anchor="middle" fill="#334155" font-family="system-ui, Arial, sans-serif" font-weight="700" font-size="13">Дистанція — уздовж однієї смуги  •  Інтервал — бокова відстань між ТЗ</text>
+</svg>

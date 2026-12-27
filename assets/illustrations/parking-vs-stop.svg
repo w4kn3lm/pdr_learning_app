@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 230" role="img" aria-label="Різниця між зупинкою і стоянкою">
+  <rect width="600" height="230" rx="14" fill="#F1F5F9"/>
+  <!-- Left card: <= 5 min -->
+  <rect x="18" y="20" width="272" height="190" rx="12" fill="#FFFFFF" stroke="#2563EB" stroke-width="2.5"/>
+  <rect x="18" y="20" width="272" height="38" rx="10" fill="#DBEAFE"/>
+  <text x="154" y="45" text-anchor="middle" fill="#1E40AF" font-family="system-ui, Arial, sans-serif" font-weight="800" font-size="15">НЕ СТОЯНКА (зупинка)</text>
+  <text x="154" y="88" text-anchor="middle" fill="#0F172A" font-family="system-ui, Arial, sans-serif" font-weight="800" font-size="28">до 5 хв</text>
+  <text x="154" y="114" text-anchor="middle" fill="#475569" font-family="system-ui, Arial, sans-serif" font-weight="600" font-size="13">або БІЛЬШЕ 5 хв, якщо це:</text>
+  <text x="154" y="140" text-anchor="middle" fill="#1E293B" font-family="system-ui, Arial, sans-serif" font-weight="700" font-size="13">• посадка / висадка пасажирів</text>
+  <text x="154" y="162" text-anchor="middle" fill="#1E293B" font-family="system-ui, Arial, sans-serif" font-weight="700" font-size="13">• завантаження / розвантаження</text>
+  <text x="154" y="184" text-anchor="middle" fill="#1E293B" font-family="system-ui, Arial, sans-serif" font-weight="700" font-size="13">• вимога ПДР (світлофор тощо)</text>
+
+  <!-- Right card: > 5 min -->
+  <rect x="310" y="20" width="272" height="190" rx="12" fill="#FFFFFF" stroke="#D97706" stroke-width="2.5"/>
+  <rect x="310" y="20" width="272" height="38" rx="10" fill="#FEF3C7"/>
+  <text x="446" y="45" text-anchor="middle" fill="#92400E" font-family="system-ui, Arial, sans-serif" font-weight="800" font-size="15">СТОЯНКА (ПДР 1.10)</text>
+  <text x="446" y="88" text-anchor="middle" fill="#0F172A" font-family="system-ui, Arial, sans-serif" font-weight="800" font-size="28">&gt; 5 хв</text>
+  <text x="446" y="114" text-anchor="middle" fill="#475569" font-family="system-ui, Arial, sans-serif" font-weight="600" font-size="13">з причин, НЕ пов'язаних із:</text>
+  <text x="446" y="140" text-anchor="middle" fill="#92400E" font-family="system-ui, Arial, sans-serif" font-weight="700" font-size="13">✕ виконанням вимог ПДР</text>
+  <text x="446" y="162" text-anchor="middle" fill="#92400E" font-family="system-ui, Arial, sans-serif" font-weight="700" font-size="13">✕ посадкою / висадкою пасажирів</text>
+  <text x="446" y="184" text-anchor="middle" fill="#92400E" font-family="system-ui, Arial, sans-serif" font-weight="700" font-size="13">✕ завантаженням / розвантаженням</text>
+</svg>

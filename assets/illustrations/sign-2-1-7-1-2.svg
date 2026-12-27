@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 220" role="img" aria-label="Попередження про знак 2.2 STOP за допомогою 2.1 і 7.1.2">
+  <rect width="600" height="220" rx="14" fill="#F1F5F9"/>
+  <!-- Road -->
+  <rect x="24" y="124" width="552" height="46" rx="6" fill="#475569"/>
+  <line x1="24" y1="147" x2="576" y2="147" stroke="#FFFFFF" stroke-width="2.5" stroke-dasharray="14 10"/>
+  <!-- Crossroad at right -->
+  <rect x="492" y="70" width="76" height="126" fill="#475569"/>
+  <rect x="492" y="124" width="76" height="46" fill="#475569"/>
+
+  <!-- Advance combination: 2.1 + 7.1.2 -->
+  <g transform="translate(86, 14)">
+    <g transform="scale(0.46)">
+      <path d="M12 20 Q8 13 16 13 L104 13 Q112 13 108 20 L64 103 Q60 110 56 103 Z" fill="#FFFFFF" stroke="#0F172A" stroke-width="2"/>
+      <path d="M15 21 Q12 16 18 16 L102 16 Q108 16 105 21 L63 100 Q60 105 57 100 Z" fill="#DC2626"/>
+      <polygon points="31,29 89,29 60,84" fill="#FFFFFF"/>
+    </g>
+    <g transform="translate(3, 46) scale(0.41)">
+      <rect x="8" y="20" width="104" height="80" rx="8" fill="#FFFFFF" stroke="#111827" stroke-width="5"/>
+      <text x="60" y="54" text-anchor="middle" fill="#111827" font-family="system-ui, Arial, sans-serif" font-weight="800" font-size="26">STOP</text>
+      <text x="60" y="84" text-anchor="middle" fill="#111827" font-family="system-ui, Arial, sans-serif" font-weight="800" font-size="25">250 м</text>
+    </g>
+  </g>
+  <line x1="114" y1="104" x2="114" y2="124" stroke="#334155" stroke-width="3"/>
+
+  <!-- Distance arrow -->
+  <line x1="158" y1="74" x2="412" y2="74" stroke="#2563EB" stroke-width="3.5" stroke-dasharray="9 6"/>
+  <polygon points="416,74 402,66 402,82" fill="#2563EB"/>
+  <rect x="242" y="56" width="88" height="32" rx="16" fill="#2563EB"/>
+  <text x="286" y="77" text-anchor="middle" fill="#FFFFFF" font-family="system-ui, Arial, sans-serif" font-weight="800" font-size="14">250 м</text>
+
+  <!-- Sign 2.2 STOP right before intersection -->
+  <g transform="translate(422, 34) scale(0.55)">
+    <polygon points="40,12 80,12 108,40 108,80 80,108 40,108 12,80 12,40" fill="#DC2626" stroke="#FFFFFF" stroke-width="4"/>
+    <text x="60" y="70" text-anchor="middle" fill="#FFFFFF" font-family="system-ui, Arial, sans-serif" font-weight="800" font-size="29">STOP</text>
+  </g>
+  <line x1="455" y1="96" x2="455" y2="124" stroke="#334155" stroke-width="3"/>
+
+  <text x="114" y="198" text-anchor="middle" fill="#0F172A" font-family="system-ui, Arial, sans-serif" font-weight="800" font-size="13">2.1 + 7.1.2 (заздалегідь)</text>
+  <text x="455" y="198" text-anchor="middle" fill="#991B1B" font-family="system-ui, Arial, sans-serif" font-weight="800" font-size="13">2.2 (перед перехрестям)</text>
+</svg>

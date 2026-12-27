@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Знак 2.5 Перевага зустрічного руху">
+  <circle cx="60" cy="60" r="52" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <circle cx="60" cy="60" r="46" fill="#FFFFFF" stroke="#DC2626" stroke-width="10"/>
+  <!-- Left arrow (oncoming direction, pointing DOWN) = BLACK (has priority) -->
+  <path d="M43 32 L43 70 L34 70 L46 88 L58 70 L49 70 L49 32 Z" fill="#111827"/>
+  <!-- Right arrow (my direction, pointing UP) = RED (must yield) -->
+  <path d="M71 88 L71 50 L62 50 L74 32 L86 50 L77 50 L77 88 Z" fill="#DC2626"/>
+</svg>

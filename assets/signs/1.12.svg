@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Розмітка 1.12 Стоп-лінія">
+  <rect x="8" y="8" width="104" height="104" rx="10" fill="#334155"/>
+  <!-- Cross road -->
+  <rect x="8" y="20" width="104" height="24" fill="#475569"/>
+  <line x1="12" y1="32" x2="108" y2="32" stroke="#FFFFFF" stroke-width="2.5" stroke-dasharray="8 8"/>
+  <!-- Approaching lane -->
+  <line x1="60" y1="48" x2="60" y2="112" stroke="#FFFFFF" stroke-width="2.5" stroke-dasharray="9 8"/>
+  <!-- Broad transverse stop line 1.12 -->
+  <rect x="60" y="52" width="48" height="10" fill="#FFFFFF"/>
+  <!-- Label badge -->
+  <rect x="14" y="50" width="38" height="20" rx="5" fill="#FACC15"/>
+  <text x="33" y="65" text-anchor="middle" fill="#0F172A" font-family="system-ui, Arial, sans-serif" font-weight="800" font-size="13">1.12</text>
+</svg>

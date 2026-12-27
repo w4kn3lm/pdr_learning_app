@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 290" role="img" aria-label="Елементи автомобільної дороги">
+  <rect width="600" height="290" rx="14" fill="#F1F5F9"/>
+  <!-- Cross-section sky/grass -->
+  <rect x="0" y="130" width="600" height="160" rx="14" fill="#E2E8F0"/>
+  <!-- Sidewalk left (Тротуар) -->
+  <rect x="20" y="128" width="66" height="54" fill="#CBD5E1" stroke="#64748B" stroke-width="2"/>
+  <rect x="20" y="122" width="66" height="8" fill="#94A3B8"/>
+  <!-- Grass gap -->
+  <rect x="86" y="134" width="26" height="48" fill="#86EFAC"/>
+  <!-- Shoulder left (Узбіччя) -->
+  <rect x="112" y="140" width="54" height="42" fill="#D6D3D1" stroke="#78716C" stroke-width="1.5"/>
+  <!-- Carriageway 1 (Проїзна частина 1) -->
+  <rect x="166" y="140" width="114" height="42" fill="#475569"/>
+  <line x1="223" y1="140" x2="223" y2="182" stroke="#FFFFFF" stroke-width="2.5" stroke-dasharray="6 5"/>
+  <line x1="168" y1="140" x2="168" y2="182" stroke="#FFFFFF" stroke-width="3"/>
+  <!-- Dividing strip (Розділювальна смуга 1.2) -->
+  <rect x="280" y="134" width="40" height="48" fill="#4ADE80" stroke="#15803D" stroke-width="2"/>
+  <line x1="280" y1="140" x2="280" y2="182" stroke="#FFFFFF" stroke-width="4"/>
+  <line x1="320" y1="140" x2="320" y2="182" stroke="#FFFFFF" stroke-width="4"/>
+  <!-- Carriageway 2 (Проїзна частина 2) -->
+  <rect x="320" y="140" width="114" height="42" fill="#475569"/>
+  <line x1="377" y1="140" x2="377" y2="182" stroke="#FFFFFF" stroke-width="2.5" stroke-dasharray="6 5"/>
+  <line x1="432" y1="140" x2="432" y2="182" stroke="#FFFFFF" stroke-width="3"/>
+  <!-- Shoulder right -->
+  <rect x="434" y="140" width="54" height="42" fill="#D6D3D1" stroke="#78716C" stroke-width="1.5"/>
+  <!-- Sidewalk right -->
+  <rect x="488" y="128" width="92" height="54" fill="#CBD5E1" stroke="#64748B" stroke-width="2"/>
+  <rect x="488" y="122" width="92" height="8" fill="#94A3B8"/>
+
+  <!-- Top Dimension Brackets & Labels -->
+  <g font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" font-weight="700" fill="#0F172A">
+    <!-- Тротуар -->
+    <line x1="53" y1="74" x2="53" y2="120" stroke="#334155" stroke-width="2"/>
+    <circle cx="53" cy="120" r="3.5" fill="#334155"/>
+    <text x="53" y="64" text-anchor="middle" font-size="14">Тротуар</text>
+
+    <!-- Узбіччя -->
+    <line x1="139" y1="106" x2="139" y2="138" stroke="#78716C" stroke-width="2"/>
+    <circle cx="139" cy="138" r="3.5" fill="#78716C"/>
+    <text x="139" y="96" text-anchor="middle" font-size="14">Узбіччя</text>
+
+    <!-- Розділювальна смуга -->
+    <line x1="300" y1="44" x2="300" y2="132" stroke="#15803D" stroke-width="2"/>
+    <circle cx="300" cy="132" r="3.5" fill="#15803D"/>
+    <text x="300" y="26" text-anchor="middle" font-size="14" fill="#166534">Розділювальна смуга</text>
+    <text x="300" y="42" text-anchor="middle" font-size="12" fill="#15803D">(розмітка 1.2)</text>
+
+    <!-- Смуга руху >= 2,75 м -->
+    <line x1="378" y1="104" x2="432" y2="104" stroke="#2563EB" stroke-width="2.5"/>
+    <line x1="378" y1="98" x2="378" y2="110" stroke="#2563EB" stroke-width="2"/>
+    <line x1="432" y1="98" x2="432" y2="110" stroke="#2563EB" stroke-width="2"/>
+    <text x="415" y="80" text-anchor="middle" font-size="13" fill="#1D4ED8">Смуга руху</text>
+    <text x="415" y="95" text-anchor="middle" font-size="12" fill="#1D4ED8">≥ 2,75 м</text>
+
+    <!-- Тротуар праворуч -->
+    <line x1="534" y1="74" x2="534" y2="120" stroke="#334155" stroke-width="2"/>
+    <circle cx="534" cy="120" r="3.5" fill="#334155"/>
+    <text x="534" y="64" text-anchor="middle" font-size="14">Тротуар</text>
+
+    <!-- Bottom brackets: Проїзна частина 1 & 2 -->
+    <path d="M168 192 V204 H278 V192" fill="none" stroke="#0F172A" stroke-width="2.2"/>
+    <text x="223" y="224" text-anchor="middle" font-size="13">Проїзна частина</text>
+
+    <path d="M322 192 V204 H432 V192" fill="none" stroke="#0F172A" stroke-width="2.2"/>
+    <text x="377" y="224" text-anchor="middle" font-size="13">Проїзна частина</text>
+
+    <!-- Whole road bracket -->
+    <path d="M22 246 V258 H578 V246" fill="none" stroke="#16A34A" stroke-width="2.5"/>
+    <text x="300" y="278" text-anchor="middle" font-size="14" fill="#166534">Автомобільна дорога (вулиця) — обмежена зовнішнім краєм тротуарів</text>
+  </g>
+</svg>

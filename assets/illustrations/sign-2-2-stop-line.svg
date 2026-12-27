@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 260" role="img" aria-label="Де зупинятися перед знаком 2.2 STOP">
+  <rect width="600" height="260" rx="14" fill="#F1F5F9"/>
+  <!-- Left scenario: WITH stop line 1.12 -->
+  <rect x="16" y="16" width="276" height="228" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+  <text x="154" y="42" text-anchor="middle" fill="#0F172A" font-family="system-ui, Arial, sans-serif" font-weight="800" font-size="14">Є стоп-лінія (розмітка 1.12)</text>
+  <rect x="42" y="58" width="224" height="36" fill="#475569"/>
+  <rect x="114" y="94" width="104" height="130" fill="#475569"/>
+  <line x1="166" y1="94" x2="166" y2="224" stroke="#FFFFFF" stroke-width="2" stroke-dasharray="10 8"/>
+  <!-- Stop line 1.12 -->
+  <rect x="166" y="106" width="52" height="9" fill="#FFFFFF"/>
+  <text x="64" y="116" fill="#1D4ED8" font-family="system-ui, Arial, sans-serif" font-weight="800" font-size="12">1.12 →</text>
+  <!-- Stopped car BEFORE 1.12 -->
+  <rect x="174" y="124" width="36" height="56" rx="8" fill="#2563EB" stroke="#1E3A8A" stroke-width="2"/>
+  <rect x="179" y="132" width="26" height="15" rx="4" fill="#93C5FD"/>
+  <!-- STOP sign farther back -->
+  <g transform="translate(220, 146) scale(0.35)">
+    <polygon points="40,12 80,12 108,40 108,80 80,108 40,108 12,80 12,40" fill="#DC2626" stroke="#FFFFFF" stroke-width="4"/>
+    <text x="60" y="70" text-anchor="middle" fill="#FFFFFF" font-family="system-ui, Arial, sans-serif" font-weight="800" font-size="29">STOP</text>
+  </g>
+  <text x="154" y="210" text-anchor="middle" fill="#166534" font-family="system-ui, Arial, sans-serif" font-weight="800" font-size="12.5">Зупинка перед розміткою 1.12</text>
+
+  <!-- Right scenario: WITHOUT stop line -->
+  <rect x="308" y="16" width="276" height="228" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+  <text x="446" y="42" text-anchor="middle" fill="#0F172A" font-family="system-ui, Arial, sans-serif" font-weight="800" font-size="14">Немає стоп-лінії</text>
+  <rect x="334" y="58" width="224" height="36" fill="#475569"/>
+  <rect x="406" y="94" width="104" height="130" fill="#475569"/>
+  <line x1="458" y1="94" x2="458" y2="224" stroke="#FFFFFF" stroke-width="2" stroke-dasharray="10 8"/>
+  <!-- STOP sign -->
+  <g transform="translate(514, 108) scale(0.35)">
+    <polygon points="40,12 80,12 108,40 108,80 80,108 40,108 12,80 12,40" fill="#DC2626" stroke="#FFFFFF" stroke-width="4"/>
+    <text x="60" y="70" text-anchor="middle" fill="#FFFFFF" font-family="system-ui, Arial, sans-serif" font-weight="800" font-size="29">STOP</text>
+  </g>
+  <!-- Dashed guide line across from sign -->
+  <line x1="458" y1="129" x2="518" y2="129" stroke="#FACC15" stroke-width="3" stroke-dasharray="5 4"/>
+  <!-- Car stopped BEFORE sign -->
+  <rect x="466" y="136" width="36" height="56" rx="8" fill="#16A34A" stroke="#14532D" stroke-width="2"/>
+  <rect x="471" y="144" width="26" height="15" rx="4" fill="#BBF7D0"/>
+  <text x="446" y="210" text-anchor="middle" fill="#166534" font-family="system-ui, Arial, sans-serif" font-weight="800" font-size="12.5">Зупинка перед знаком 2.2</text>
+</svg>
